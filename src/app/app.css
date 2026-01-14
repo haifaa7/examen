@@ -1,0 +1,9 @@
+/* Conteneur principal sous la barre de titre */
+
+:host {
+  display: block;
+}
+
+router-outlet {
+  display: block;
+}
